@@ -50,7 +50,7 @@
     "subsrt": "^1.1.1",
     "rollup-plugin-esbuild": "^6.2.1",
     "sass": "^1.105.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "vinyl-buffer": "^1.0.1",
     "vinyl-source-stream": "^2.0.0",
     "vitest": "^5.1.2"
